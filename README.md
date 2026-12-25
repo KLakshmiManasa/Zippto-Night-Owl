@@ -1,5 +1,7 @@
 # Zippto Night Owl — Data Analyst Project (v1.1)
 
+**Live Dashboard:** https://zippto-night-owl-d8wnpm6efve7wwbvcd45d8.streamlit.app/
+
 End-to-end analytics pipeline, DuckDB SQL queries, statistical experiment evaluation, interactive Streamlit dashboard, and CFO recommendation memo for **Zippto Night Owl** (`00:00–03:59` IST delivery launch, 16 weeks starting `2026-08-03`, night delivery launched `2026-09-28`).
 
 ---
@@ -74,8 +76,9 @@ streamlit run app.py
 ```
 
 ### Streamlit Community Cloud Deployment
-- Point Streamlit Cloud to `app.py` with `requirements.txt` in the repo root.
-- Ensure `data/orders_with_margin.parquet`, `stores.csv`, and `experiment_assignment.csv` remain committed (they are **not** excluded by `.gitignore`).
+- **Live URL:** https://zippto-night-owl-d8wnpm6efve7wwbvcd45d8.streamlit.app/
+- Connected to `KLakshmiManasa/Zippto-Night-Owl`, branch `main`, main file `app.py`, with `requirements.txt` in the repo root.
+- `data/orders_with_margin.parquet`, `stores.csv`, and `experiment_assignment.csv` remain committed (not excluded by `.gitignore`).
 
 ---
 
